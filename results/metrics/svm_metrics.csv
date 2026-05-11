@@ -1,0 +1,15 @@
+metric,value
+accuracy,0.63225
+precision,0.2599502487562189
+recall,0.597997138769671
+f1,0.3623753792804508
+confusion_matrix,"[[2111, 1190], [281, 418]]"
+classification_report,"              precision    recall  f1-score   support
+
+           0       0.88      0.64      0.74      3301
+           1       0.26      0.60      0.36       699
+
+    accuracy                           0.63      4000
+   macro avg       0.57      0.62      0.55      4000
+weighted avg       0.77      0.63      0.68      4000
+"
